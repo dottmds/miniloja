@@ -3,15 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Miniloja - Loja Virtual</title>
+    <title>MiniLoja - Loja Virtual</title>
 
     <link rel="stylesheet" href="./css/style.css">
-    <script src="./JS/script.js" defer></script>
-
+    <script src="./js/script.js" defer></script>
 </head>
 <body>
     <header>
-        <div class="logo">🛍️ Miniloja</div>
+        <div class="logo">🛍️ MiniLoja</div>
         <div class="header-info">
             <span>Minha Loja Virtual</span>
             <span>🛒 <strong id="contador-carrinho">0</strong></span>
@@ -22,31 +21,25 @@
         <section class="loja">
             <div class="titulo-secao">
                 <h1>Nossos Produtos</h1>
-                <p>Escolha seus produtos favoritos!!!</p>
+                <p>Escolha seus produtos favoritos!!</p>
             </div>
             <div id="lista-produtos" class="grid-produtos">
-                <div class="card-produto">
-                    <div class="produto-imagem">IMAGEM</div>
-                    <h3>NOME DO PRODUTO</h3>
-                    <p class="preco">PREÇO</p>
-                    <p class="estoque">Estoque: ESTOQUE unidades</p>
-                    <button class="btn-adicionar" data-id="">Adicionar</button>
-                </div>
+                
             </div>
         </section>
-        
+
         <aside class="carrinho">
-            <h2>🛒 Meu carrinho</h2>
+            <h2>🛒 Meu Carrinho</h2>
             <div id="lista-carrinho"></div>
             <div class="resumo-carrinho">
                 <div class="linha-total">
                     <span>Total:</span>
                     <strong id="total-carrinho">R$ 0,00</strong>
                 </div>
-                <button id="btn-finalizar" class="btn-finalizar">Finalizar compra</button>
+                <button id="btn-finalizar" class="btn-finalizar" onclick="finalizar()">Finalizar Compra</button>
             </div>
         </aside>
     </main>
-
+    
 </body>
 </html>
